@@ -1,0 +1,20 @@
+//Estocado, John Paulo P.
+//Bsit - 304
+//Activity#3
+
+void main () {
+  int num1 = 22; //Declaration number1
+  int num2 = 25; //Declaration number2
+  
+  //Computation
+  int sum = num1 + num2;
+  int diff = num1 - num2;
+  int product = num1 * num2;
+  double qoutient = num1 / num2;
+  
+  //Output
+  print ("The sum of $num1 + $num2 = $sum");
+  print ("The difference of $num1 - $num2 = $diff");
+  print ("The product of $num1 * $num2 = $product");
+  print ("The product of $num1 / $num2 = $product");
+}
